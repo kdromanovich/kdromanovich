@@ -19,7 +19,7 @@
 ## Бизнес-процессы
 
 - [InvoiceGuard](https://github.com/kdromanovich/invoiceguard-n8n-invoice-processing/blob/main/README_RU.md) сверяет счета с заказами и поставками. [На одну единицу товара пришло два счёта](https://github.com/kdromanovich/invoiceguard-n8n-invoice-processing/blob/main/docs/demo.txt). Один стал черновиком, второй ушёл на проверку. Оплаты нет.
-- [Multi-Agent Business Assistant](https://github.com/kdromanovich/multi-agent-business-assistant/blob/main/README_RU.md) [возобновил процесс LangGraph после сбоя](https://github.com/kdromanovich/multi-agent-business-assistant/blob/main/docs/demo.txt). Расчёт сохранился, два подтверждения черновика дали одну запись. Отправки нет.
+- [Multi-Agent Business Assistant](https://github.com/kdromanovich/multi-agent-business-assistant/blob/main/README_RU.md) [возобновил процесс LangGraph после сбоя](https://github.com/kdromanovich/multi-agent-business-assistant/blob/main/docs/demo.txt). Расчёт сохранился. Проверяющий дважды подтвердил один черновик. Сервис записал решение один раз. Отправки нет.
 - [Settlefold](https://github.com/kdromanovich/settlefold/blob/main/README.ru.md) сверяет две CSV-выгрузки в SQLite. [Исправление возврата с 8 до 11 долларов](https://github.com/kdromanovich/settlefold/blob/main/README.ru.md#демонстрация) блокирует повторное закрытие до устранения расхождения.
 - [AI Content Operations](https://github.com/kdromanovich/ai-content-operations-platform/blob/main/README_RU.md) отслеживает согласование и [13 подтверждений публикации](https://github.com/kdromanovich/ai-content-operations-platform/blob/main/docs/demo.txt). Последняя ссылка приходит с задержкой. Система не проверяет доступность для зрителей.
 

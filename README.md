@@ -19,7 +19,7 @@ The examples run locally on synthetic data without paid API keys. For a quick bu
 ## Business workflows
 
 - [InvoiceGuard](https://github.com/kdromanovich/invoiceguard-n8n-invoice-processing) checks bills against orders and receipts. [Two invoices competed for one unit](https://github.com/kdromanovich/invoiceguard-n8n-invoice-processing/blob/main/docs/demo.txt). One became a draft, one went to review. No payment.
-- [Multi-Agent Business Assistant](https://github.com/kdromanovich/multi-agent-business-assistant) [resumed a LangGraph workflow after a failure](https://github.com/kdromanovich/multi-agent-business-assistant/blob/main/docs/demo.txt). The calculation survived. Two approvals recorded one decision. Nothing was sent.
+- [Multi-Agent Business Assistant](https://github.com/kdromanovich/multi-agent-business-assistant) [resumed a LangGraph workflow after a failure](https://github.com/kdromanovich/multi-agent-business-assistant/blob/main/docs/demo.txt). The calculation survived. The reviewer submitted the same approval twice. The service recorded it once. Nothing was sent.
 - [Settlefold](https://github.com/kdromanovich/settlefold) reconciles two CSV exports in SQLite. [A refund revised from 8 to 11 USD](https://github.com/kdromanovich/settlefold/blob/main/README.md#demo) blocks the next close until the books agree.
 - [AI Content Operations](https://github.com/kdromanovich/ai-content-operations-platform) tracks approvals and [13 publication receipts](https://github.com/kdromanovich/ai-content-operations-platform/blob/main/docs/demo.txt). A late reply completes the set of links. Audience access remains unverified.
 
